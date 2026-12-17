@@ -1,33 +1,27 @@
-CustomyShop
 
-A modern, responsive e-commerce website built as a hands-on project to improve my front-end development skills.
+# CustomyShop
 
-I'm building this project step by step, starting with HTML and CSS, then gradually adding JavaScript and React as I learn and improve.
+A modern, responsive e-commerce website built to improve my front-end development skills through hands-on practice.
 
-Tech Stack
+This project is being developed step by step, starting with HTML and CSS, and gradually evolving with JavaScript and React as I continue learning.
 
-HTML5
+## Tech Stack
 
-CSS3
+- HTML5
+- CSS3
+- JavaScript (Planned)
+- React (Planned)
 
-JavaScript (Planned)
+## Goals
 
-React (Planned)
+- Build a clean and responsive user interface.
+- Improve layout and styling skills.
+- Write clean and maintainable code.
+- Add interactive features and reusable components.
+- Gradually develop a complete e-commerce experience.
 
-Goals
+## Project Status
 
-Build a clean and responsive user interface.
+**In Development**
 
-Improve my layout and styling skills.
-
-Practice writing clean and maintainable code.
-
-Add interactive features and reusable components.
-
-Turn this project into a more complete e-commerce application over time.
-
-Project Status
-
-Currently in development.
-
-More features and improvements will be added as the project evolves.
+This project will continue to evolve as I learn new technologies and improve my development skills.
