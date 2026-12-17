@@ -1,0 +1,108 @@
+:root {
+  /* Primary */
+  --primary: #a72f3b;
+
+  /* Primary Tints */
+  --primary-tint-1: #ffffff;
+  --primary-tint-2: #f6eaeb;
+  --primary-tint-3: #edd5d8;
+  --primary-tint-4: #e5c1c4;
+  --primary-tint-5: #dcacb1;
+  --primary-tint-6: #ca8289;
+  --primary-tint-7: #b95962;
+
+  /* Primary Shades */
+  --primary-shade-1: #000000;
+  --primary-shade-2: #110506;
+  --primary-shade-3: #21090c;
+  --primary-shade-4: #320e12;
+  --primary-shade-5: #431318;
+  --primary-shade-6: #4c1c23;
+  --primary-shade-7: #96262f;
+
+  /* Neutral - Grays */
+  --gray-1: #f8f8f8;
+  --gray-2: #f0f0f0;
+  --gray-3: #ededed;
+  --gray-4: #d6d6d6;
+  --gray-5: #cbcbcb;
+  --gray-6: #afafaf;
+  --gray-7: #989898;
+  --gray-8: #656565;
+  --gray-9: #414141;
+  --gray-10: #242424;
+
+  /* State - Error */
+  --error: #c30000;
+  --error-light: #ed2e2e;
+  --error-bg: #fff2f2;
+
+  /* State - Warning */
+  --warning: #a9791c;
+  --warning-light: #f4b740;
+  --warning-bg: #fff8e1;
+
+  /* State - Success */
+  --success: #00966d;
+  --success-light: #00ba88;
+  --success-bg: #f3fdfa;
+
+  /* =========================
+     Font Sizes
+  ========================= */
+
+  /* Headings */
+  --text-h1: 44px;
+  --text-h2: 40px;
+  --text-h3: 32px;
+  --text-h4: 24px;
+  --text-h5: 20px;
+  --text-h6: 18px;
+
+  /* Body */
+  --text-body-1: 20px;
+  --text-body-2: 18px;
+  --text-body-3: 16px;
+  --text-body-4: 14px;
+  --text-body-5: 12px;
+  --text-body-light: 12px;
+
+  /* Captions */
+  --text-caption-1: 14px;
+  --text-caption-2: 12px;
+  --text-caption-3: 10px;
+  --text-caption-4: 10px;
+
+  /* Buttons */
+  --text-button-1: 16px;
+  --text-button-2: 14px;
+
+  /* Overlines */
+  --text-overline-1: 16px;
+  --text-overline-2: 12px;
+
+  /* Underlines */
+  --text-underline-1: 16px;
+  --text-underline-2: 12px;
+  --text-underline-3: 10px;
+
+  /* =========================
+     Font Weights
+  ========================= */
+
+  --font-regular: 400;
+  --font-medium: 500;
+  --font-bold: 700;
+
+  /* =========================
+     Line Heights
+  ========================= */
+
+  --line-height-heading: 1.4;
+  --line-height-body: 1.8;
+  --line-height-caption: 1.8;
+  --line-height-button: 1.8;
+  --line-height-button-2: 24px;
+  --line-height-overline: 1.8;
+  --line-height-underline: 1.8;
+}
