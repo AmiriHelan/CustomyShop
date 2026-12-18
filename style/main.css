@@ -11,7 +11,7 @@
 
 body {
   min-height: 100vh;
-  white-space: nowrap;
+
 }
 
 a {
@@ -26,7 +26,7 @@ button {
 }
 
 .main-wrapper {
-  padding: 1.5rem clamp(1rem, 8vw, 10rem);
+  padding: 1.5rem clamp(1rem, 6vw, 10rem);
 }
 
 .divider {
@@ -38,20 +38,12 @@ button {
 /* header */
 /* ========================= */
 
-#top-banner {
-  display: none;
-  text-align: center;
-  padding-top: 0;
-  background-color: var(--primary);
-  color: var(--primary-tint-1);
-  padding-block: .6rem;
-}
-
 header {
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 5%;
+  white-space: nowrap;
 }
 
 /* sidebar */
@@ -104,10 +96,78 @@ aside {
   display: none;
 }
 
+/* ========================= */
+/* hero section */
+/* ========================= */
+
+.hero-wrapper {
+  background-color: var(--primary-tint-3);
+  padding: 1rem;
+  border-radius: 1.4rem;
+
+  img {
+    width: 100%;
+    height: auto;
+  }
+
+  h2 {
+    text-align: center;
+    font-size: var(--text-h5);
+  }
+
+  p {
+    color: var(--gray-9);
+    font-size: var(--text-body-3);
+  }
+
+  button {
+    font-size: var(--text-button-1);
+  }
+}
+
+.hero-btns {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+
+  button {
+    padding: .7rem 1rem;
+    flex-grow: 1;
+  }
+}
+
+#products {
+  background-color: var(--primary);
+  border-radius: 1rem;
+  text-align: center;
+  color: var(--primary-tint-1);
+}
+
+#start-creating {
+  border: 2px solid var(--primary);
+  border-radius: 1rem;
+  color: var(--primary);
+}
+
+#products a svg:first-child {
+  fill: aqua !important;
+}
 
 /* ========================= */
 /* descktop */
 /* ========================= */
+
+/* top-banner */
+
+#top-banner {
+  display: none;
+  text-align: center;
+  padding-top: 0;
+  background-color: var(--primary);
+  color: var(--primary-tint-1);
+  padding-block: .6rem;
+}
 
 /* header */
 
@@ -124,6 +184,10 @@ aside {
   display: flex;
   align-items: center;
   gap: 3px;
+}
+
+.j-center {
+  justify-content: center;
 }
 
 /* ========================= */
