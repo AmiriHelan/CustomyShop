@@ -29,6 +29,11 @@ button {
   padding: 1.5rem clamp(1rem, 8vw, 10rem);
 }
 
+.divider {
+  border-bottom: 1px solid var(--gray-4);
+  display: none;
+}
+
 /* ========================= */
 /* header */
 /* ========================= */
@@ -140,7 +145,8 @@ aside {
     gap: 3rem;
   }
 
-  #top-banner {
+  #top-banner,
+  .divider {
     display: block;
   }
 
