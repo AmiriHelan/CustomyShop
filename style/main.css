@@ -11,4 +11,124 @@
 
 body {
   min-height: 100vh;
+  padding: 1.5rem clamp(1rem, 8vw, 10rem);
+  white-space: nowrap;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  background-color: transparent;
+}
+
+/* ========================= */
+/* header */
+/* ========================= */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5%;
+}
+
+/* sidebar */
+
+aside {
+  svg {
+    width: 36px;
+    height: auto;
+    margin-top: 8px;
+  }
+}
+
+/* seachbar */
+
+.srch-wrapper {
+  flex-grow: 1;
+  position: relative;
+  max-width: 70%;
+
+  input {
+    width: 100%;
+    height: 3.5rem;
+    border-radius: 1rem;
+    border: 1px solid var(--gray-4);
+    padding-inline: 1rem;
+  }
+
+  input::placeholder {
+    color: var(--primary);
+  }
+
+  svg {
+    position: absolute;
+    left: min(1rem, 5%);
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 0;
+  }
+}
+
+/* logo */
+
+#logo-mobile {
+  width: 60px;
+  height: auto;
+  margin-top: 8px;
+}
+
+#logo-detail {
+  display: none;
+}
+
+
+/* ========================= */
+/* descktop */
+/* ========================= */
+
+/* header */
+
+.header-left {
+  display: none;
+}
+
+
+/* ========================= */
+/* utility classes */
+/* ========================= */
+
+.f-align {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+/* ========================= */
+/* Media */
+/* ========================= */
+
+@media (min-width :680px) {
+  header {
+    flex-direction: row-reverse;
+  }
+
+  aside {
+    display: none;
+  }
+
+  .header-left {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+  }
+
+  #logo-detail {
+    display: unset;
+  }
 }
