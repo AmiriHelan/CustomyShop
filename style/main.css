@@ -11,7 +11,6 @@
 
 body {
   min-height: 100vh;
-  padding: 1.5rem clamp(1rem, 8vw, 10rem);
   white-space: nowrap;
 }
 
@@ -26,9 +25,22 @@ button {
   background-color: transparent;
 }
 
+.main-wrapper {
+  padding: 1.5rem clamp(1rem, 8vw, 10rem);
+}
+
 /* ========================= */
 /* header */
 /* ========================= */
+
+#top-banner {
+  display: none;
+  text-align: center;
+  padding-top: 0;
+  background-color: var(--primary);
+  color: var(--primary-tint-1);
+  padding-block: .6rem;
+}
 
 header {
   display: flex;
@@ -126,6 +138,10 @@ aside {
     display: flex;
     align-items: center;
     gap: 3rem;
+  }
+
+  #top-banner {
+    display: block;
   }
 
   #logo-detail {
