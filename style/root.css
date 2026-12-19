@@ -1,108 +1,111 @@
 :root {
-  /* Primary */
-  --primary: #a72f3b;
+   /* Primary */
+   --primary: #a72f3b;
 
-  /* Primary Tints */
-  --primary-tint-1: #ffffff;
-  --primary-tint-2: #f6eaeb;
-  --primary-tint-3: #edd5d8;
-  --primary-tint-4: #e5c1c4;
-  --primary-tint-5: #dcacb1;
-  --primary-tint-6: #ca8289;
-  --primary-tint-7: #b95962;
+   /* Primary Tints */
+   --primary-tint-1: #ffffff;
+   --primary-tint-2: #f6eaeb;
+   --primary-tint-3: #edd5d8;
+   --primary-tint-4: #e5c1c4;
+   --primary-tint-5: #dcacb1;
+   --primary-tint-6: #ca8289;
+   --primary-tint-7: #b95962;
 
-  /* Primary Shades */
-  --primary-shade-1: #000000;
-  --primary-shade-2: #110506;
-  --primary-shade-3: #21090c;
-  --primary-shade-4: #320e12;
-  --primary-shade-5: #431318;
-  --primary-shade-6: #4c1c23;
-  --primary-shade-7: #96262f;
+   /* Primary Shades */
+   --primary-shade-1: #000000;
+   --primary-shade-2: #110506;
+   --primary-shade-3: #21090c;
+   --primary-shade-4: #320e12;
+   --primary-shade-5: #431318;
+   --primary-shade-6: #4c1c23;
+   --primary-shade-7: #96262f;
 
-  /* Neutral - Grays */
-  --gray-1: #f8f8f8;
-  --gray-2: #f0f0f0;
-  --gray-3: #ededed;
-  --gray-4: #d6d6d6;
-  --gray-5: #cbcbcb;
-  --gray-6: #afafaf;
-  --gray-7: #989898;
-  --gray-8: #656565;
-  --gray-9: #414141;
-  --gray-10: #242424;
+   /* Neutral - Grays */
+   --gray-1: #f8f8f8;
+   --gray-2: #f0f0f0;
+   --gray-3: #ededed;
+   --gray-4: #d6d6d6;
+   --gray-5: #cbcbcb;
+   --gray-6: #afafaf;
+   --gray-7: #989898;
+   --gray-8: #656565;
+   --gray-9: #414141;
+   --gray-10: #242424;
 
-  /* State - Error */
-  --error: #c30000;
-  --error-light: #ed2e2e;
-  --error-bg: #fff2f2;
+   /* State - Error */
+   --error: #c30000;
+   --error-light: #ed2e2e;
+   --error-bg: #fff2f2;
 
-  /* State - Warning */
-  --warning: #a9791c;
-  --warning-light: #f4b740;
-  --warning-bg: #fff8e1;
+   /* State - Warning */
+   --warning: #a9791c;
+   --warning-light: #f4b740;
+   --warning-bg: #fff8e1;
 
-  /* State - Success */
-  --success: #00966d;
-  --success-light: #00ba88;
-  --success-bg: #f3fdfa;
+   /* State - Success */
+   --success: #00966d;
+   --success-light: #00ba88;
+   --success-bg: #f3fdfa;
 
-  /* =========================
-     Font Sizes
-  ========================= */
 
-  /* Headings */
-  --text-h1: 44px;
-  --text-h2: 40px;
-  --text-h3: 32px;
-  --text-h4: 24px;
-  --text-h5: 20px;
-  --text-h6: 18px;
+   /* =========================
+   Fluid Typography
+   Viewport: 360px - 1440px
+========================= */
 
-  /* Body */
-  --text-body-1: 20px;
-  --text-body-2: 18px;
-  --text-body-3: 16px;
-  --text-body-4: 14px;
-  --text-body-5: 12px;
-  --text-body-light: 12px;
+   /* Headings */
+   --text-h1: clamp(2rem, calc(1.75rem + 1.1111vw), 2.75rem);
+   --text-h2: clamp(1.75rem, calc(1.5rem + 1.1111vw), 2.5rem);
+   --text-h3: clamp(1.5rem, calc(1.3333rem + 0.7407vw), 2rem);
+   --text-h4: clamp(1.25rem, calc(1.1667rem + 0.3704vw), 1.5rem);
+   --text-h5: clamp(1.125rem, calc(1.0833rem + 0.1852vw), 1.25rem);
+   --text-h6: clamp(1rem, calc(0.9583rem + 0.1852vw), 1.125rem);
 
-  /* Captions */
-  --text-caption-1: 14px;
-  --text-caption-2: 12px;
-  --text-caption-3: 10px;
-  --text-caption-4: 10px;
+   /* Body */
+   --text-body-1: clamp(1rem, calc(0.9167rem + 0.3704vw), 1.25rem);
+   --text-body-2: clamp(1rem, calc(0.9583rem + 0.1852vw), 1.125rem);
+   --text-body-3: clamp(0.9375rem, calc(0.9167rem + 0.0926vw), 1rem);
+   --text-body-4: clamp(0.875rem, calc(0.8542rem + 0.0926vw), 0.9375rem);
+   --text-body-5: clamp(0.75rem, calc(0.7292rem + 0.0926vw), 0.8125rem);
+   --text-body-light: clamp(0.75rem, calc(0.7292rem + 0.0926vw), 0.8125rem);
 
-  /* Buttons */
-  --text-button-1: 16px;
-  --text-button-2: 14px;
+   /* Captions */
+   --text-caption-1: clamp(0.75rem, calc(0.7083rem + 0.1852vw), 0.875rem);
+   --text-caption-2: clamp(0.6875rem, calc(0.6667rem + 0.0926vw), 0.75rem);
+   --text-caption-3: clamp(0.6875rem, calc(0.6667rem + 0.0926vw), 0.75rem);
+   --text-caption-4: clamp(0.6875rem, calc(0.6667rem + 0.0926vw), 0.75rem);
 
-  /* Overlines */
-  --text-overline-1: 16px;
-  --text-overline-2: 12px;
+   /* Buttons */
+   --text-button-1: clamp(0.9375rem, calc(0.9167rem + 0.0926vw), 1rem);
+   --text-button-2: clamp(0.875rem, calc(0.8542rem + 0.0926vw), 0.9375rem);
 
-  /* Underlines */
-  --text-underline-1: 16px;
-  --text-underline-2: 12px;
-  --text-underline-3: 10px;
+   /* Overlines */
+   --text-overline-1: clamp(0.875rem, calc(0.8333rem + 0.1852vw), 1rem);
+   --text-overline-2: clamp(0.75rem, calc(0.7292rem + 0.0926vw), 0.8125rem);
 
-  /* =========================
-     Font Weights
-  ========================= */
+   /* Underlines */
+   --text-underline-1: clamp(0.875rem, calc(0.8333rem + 0.1852vw), 1rem);
+   --text-underline-2: clamp(0.75rem, calc(0.7292rem + 0.0926vw), 0.8125rem);
+   --text-underline-3: clamp(0.6875rem, calc(0.6667rem + 0.0926vw), 0.75rem);
 
-  --font-regular: 400;
-  --font-medium: 500;
-  --font-bold: 700;
+   /* =========================
+   Font Weights
+========================= */
 
-  /* =========================
-     Line Heights
-  ========================= */
+   --font-regular: 400;
+   --font-medium: 500;
+   --font-bold: 700;
 
-  --line-height-heading: 1.4;
-  --line-height-body: 1.8;
-  --line-height-caption: 1.8;
-  --line-height-button: 1.8;
-  --line-height-button-2: 24px;
-  --line-height-overline: 1.8;
-  --line-height-underline: 1.8;
+   /* =========================
+   Line Heights
+========================= */
+
+   --line-height-heading: 1.3;
+   --line-height-body: 1.7;
+   --line-height-caption: 1.5;
+   --line-height-button: 1.5;
+   --line-height-button-2: 1.5;
+   --line-height-overline: 1.5;
+   --line-height-underline: 1.5;
+
 }
