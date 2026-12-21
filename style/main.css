@@ -107,17 +107,19 @@ aside {
 
   img {
     width: 100%;
+
     height: auto;
   }
 
   h2 {
     text-align: center;
-    font-size: var(--text-h5);
+    font-size: var(--text-h2);
   }
 
   p {
     color: var(--gray-9);
-    font-size: var(--text-body-3);
+    font-size: var(--text-body-1);
+    line-height: 2;
   }
 
   button {
@@ -127,7 +129,7 @@ aside {
 
 .hero-btns {
   display: flex;
-  justify-content: center;
+  flex-wrap: wrap;
   gap: 1rem;
   margin-top: 1rem;
 
@@ -150,9 +152,7 @@ aside {
   color: var(--primary);
 }
 
-#products a svg:first-child {
-  fill: aqua !important;
-}
+
 
 /* ========================= */
 /* descktop */
@@ -217,4 +217,38 @@ aside {
   #logo-detail {
     display: unset;
   }
+
+  /* ========================= */
+  /* Hero */
+  /* ========================= */
+
+  .hero-description {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    flex-basis: 25rem;
+    padding-right: 2rem;
+  }
+
+  .hero-wrapper {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    padding: 3.5rem 2rem;
+
+    img {
+      flex-basis: 40rem;
+    }
+
+    h2 {
+      text-align: start;
+    }
+  }
+
+  .hero-btns {
+    margin-top: 2.5rem;
+  }
+
 }
