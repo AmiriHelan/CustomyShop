@@ -29,10 +29,7 @@ button {
   padding: 1.5rem clamp(1rem, 6vw, 10rem);
 }
 
-.divider {
-  border-bottom: 1px solid var(--gray-4);
-  display: none;
-}
+
 
 /* ========================= */
 /* header */
@@ -96,6 +93,21 @@ aside {
   display: none;
 }
 
+/* descktop */
+
+.header-left {
+  display: none;
+}
+
+#top-banner {
+  display: none;
+  text-align: center;
+  padding-top: 0;
+  background-color: var(--primary);
+  color: var(--primary-tint-1);
+  padding-block: .6rem;
+}
+
 /* ========================= */
 /* hero section */
 /* ========================= */
@@ -152,30 +164,6 @@ aside {
   color: var(--primary);
 }
 
-
-
-/* ========================= */
-/* descktop */
-/* ========================= */
-
-/* top-banner */
-
-#top-banner {
-  display: none;
-  text-align: center;
-  padding-top: 0;
-  background-color: var(--primary);
-  color: var(--primary-tint-1);
-  padding-block: .6rem;
-}
-
-/* header */
-
-.header-left {
-  display: none;
-}
-
-
 /* ========================= */
 /* utility classes */
 /* ========================= */
@@ -184,6 +172,12 @@ aside {
   display: flex;
   align-items: center;
   gap: 3px;
+}
+
+.divider {
+  height: 1px;
+  background-color: var(--gray-4);
+  display: none;
 }
 
 .j-center {
